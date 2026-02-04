@@ -4,6 +4,7 @@ const cors=require('cors')
 const app=express();
 app.use(cors());
 app.use(express.json());
+app.use(express.static("./public"))
 
 
 
@@ -49,5 +50,11 @@ app.patch("/notes/:id",async (req,res)=>{
     message:"Note Updated Successfully",
    })
 
+})
+
+app.use("*name",(req,res)=>{
+    res.send("This is wild card")
+    res.sendFile("D:/DOCUMENTS/BACKND/Day-8/Backend/Public/index.html")
+    //res.sendFile(path.join(__dirname,"..","/public/index.html"))
 })
 module.exports=app;

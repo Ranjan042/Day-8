@@ -31,3 +31,10 @@ html{
   padding-block: 1rem;
   padding-inline:3rem;
 }
+.note-form{
+  background-color: #494949;
+  padding: 1rem;
+  border-radius: 0.7 rem;
+  max-width: 20rem;
+  color: rgb(255,253,249);
+}
